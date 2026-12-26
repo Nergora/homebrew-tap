@@ -15,14 +15,13 @@ cask "nergora-ofis-kit" do
   version "2026.12.25"
   sha256 "1a3cce611035bac11b0825cb1964404a337dc854ed46f8176ca5c06c6fe00052"
 
-  url "https://github.com/Nergora/nergora-office-public/releases/download/v#{version}/Nergora-Ofis-Kit-#{version}-osx-arm64.app.zip",
-      verified: "github.com/Nergora/nergora-office-public/"
+  url "https://github.com/Nergora/nergora-office-public/releases/download/v#{version}/Nergora-Ofis-Kit-#{version}-osx-arm64.app.zip"
   name "Nergora Ofis Kit"
   desc "Ücretsiz UYAP belge araçları, hukuk hesaplayıcıları ve CAdES döküman imzalama"
   homepage "https://nergora.com"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "Nergora Ofis Kit.app"
 
