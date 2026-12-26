@@ -13,7 +13,7 @@
 #     · Resmî havuz   :  homebrew/homebrew-cask → Casks/n/nergora-ofis-kit.rb (PR + audit)
 cask "nergora-ofis-kit" do
   version "2026.12.25"
-  sha256 "1a3cce611035bac11b0825cb1964404a337dc854ed46f8176ca5c06c6fe00052"
+  sha256 "8f7e5c6eff1d1f562d2216a3b233ec9c3a2337abc0f50b3cc02df71375e98371"
 
   url "https://github.com/Nergora/nergora-office-public/releases/download/v#{version}/Nergora-Ofis-Kit-#{version}-osx-arm64.app.zip"
   name "Nergora Ofis Kit"
